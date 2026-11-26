@@ -1,4 +1,32 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
-@import "tailwindcss";
-:root { font-family: 'DM Sans', sans-serif; color: #262421; background: #f7f5f0; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
-* { box-sizing: border-box; } body { margin: 0; min-width: 320px; } button, input, select { font: inherit; }
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-zinc-50 text-zinc-900 antialiased;
+    overflow-x: hidden;
+  }
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.animate-pop  { animation: pop 0.16s ease-out; }
+.animate-fade { animation: fade 0.16s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pop, .animate-fade { animation: none; }
+}
+@keyframes eq { 0%,100% { transform: scaleY(.3) } 50% { transform: scaleY(1) } }
+.eq-bar { transform-origin: bottom; animation: eq 1s ease-in-out infinite }
+.eq-bar:nth-child(2) { animation-delay: .2s } .eq-bar:nth-child(3) { animation-delay: .4s }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important } }
