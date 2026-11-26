@@ -1,0 +1,12 @@
+[
+  { "id": 1, "title": "Golden Hour", "artist": "Kacey Musgraves", "genre": "Pop", "duration": 204 },
+  { "id": 2, "title": "Midnight City", "artist": "M83", "genre": "Electronic", "duration": 243 },
+  { "id": 3, "title": "Rivers and Roads", "artist": "The Head and the Heart", "genre": "Indie", "duration": 263 },
+  { "id": 4, "title": "Pink + White", "artist": "Frank Ocean", "genre": "R&B", "duration": 184 },
+  { "id": 5, "title": "Dreams", "artist": "Fleetwood Mac", "genre": "Rock", "duration": 257 },
+  { "id": 6, "title": "Sunset Lover", "artist": "Petit Biscuit", "genre": "Electronic", "duration": 237 },
+  { "id": 7, "title": "Holocene", "artist": "Bon Iver", "genre": "Indie", "duration": 337 },
+  { "id": 8, "title": "Electric Feel", "artist": "MGMT", "genre": "Pop", "duration": 229 },
+  { "id": 9, "title": "Lovely Day", "artist": "Bill Withers", "genre": "Soul", "duration": 253 },
+  { "id": 10, "title": "Breezin'", "artist": "George Benson", "genre": "Jazz", "duration": 351 }
+]
